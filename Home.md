@@ -6,6 +6,15 @@
 
 ## 使用案例設計圖
 
+![Use Case Diagram](https://i.imgur.com/QH8x68s.png)
 
 
 ## 使用案例規格
+
+![](https://i.imgur.com/yfc03Gt.png)
+
+
+
+## 類別圖
+
+![](https://i.imgur.com/ExoL7Gj.png)
